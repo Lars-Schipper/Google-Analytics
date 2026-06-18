@@ -1,4 +1,4 @@
-# Esperto Studio — GA4 practice site
+# Northwind Studio — GA4 practice site
 
 A small, multi-page business website built to give you real data to explore while you work through the Google Analytics certification course. It's plain HTML/CSS/JS — no build step — so it deploys to Vercel in a couple of clicks.
 
