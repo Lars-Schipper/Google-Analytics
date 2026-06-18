@@ -8,7 +8,7 @@
            loads this file, so you only edit it in ONE place.
    ============================================================ */
 
-const GA_MEASUREMENT_ID = "G-XXXXXXXXXX"; // <-- replace this
+const GA_MEASUREMENT_ID = "G-HJM75X73PN"; // <-- your GA4 Measurement ID
 
 /* ------------------------------------------------------------
    Below this line you normally don't need to change anything.
